@@ -20,7 +20,6 @@ bool Parse(int argc, wchar_t* argv[]) {
 	if (_wcsicmp(inFile.c_str(), outFile.c_str()) == 0) return false;
 	return true;
 }
-
 int wmain(int argc, wchar_t* argv[]) {
 	ios::sync_with_stdio(false);
 	if (!Parse(argc, argv)) { cout << "Fail BADARGS\n"; return 1; }
