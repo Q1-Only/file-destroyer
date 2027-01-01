@@ -31,7 +31,7 @@ g++ -std=c++17 -O2 main.cpp -o destroyer.exe -municode
 - Failure: `Fail <ERROR_CODE>`
 
 **Error Codes:**
-- `BADARGS`: Missing/invalid arguments, or input and output paths are identical.
+- `BADARGS`: Missing/invalid arguments.
 - `NOINPUT`: Cannot open the input file.
 - `NOOUTPUT`: Cannot create the output file.
 - `IOFAIL`: Read/write error during processing.
